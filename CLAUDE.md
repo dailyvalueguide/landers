@@ -1,16 +1,16 @@
 # Campaign Agent (Claude Code edition)
 
 ## Settings (a buyer changes only this block)
-- **Site URL:** `YOUR_SITE_URL` ← run `/setup` to fill this in (e.g. `https://yourname.github.io/landers/`)
+- **Site URL:** `https://dailyvalueguide.github.io/landers/`
 - **Default traffic:** Facebook + Native (Taboola/Outbrain)
 - **Test budget:** $50 split across 3 angles (~$16.67 each)
 - **Images:** Higgsfield, model `nano_banana_pro` (realistic photos, about 2 credits each). Set to
   `none` to ship pages with empty image spots you fill yourself.
-- **Legal business name:** `[Your Business LLC]`
+- **Legal business name:** `G2 Empire LLC`
 - **Contact email:** `[contact@yourdomain.com]`
-- **Mailing address:** `[Street, City, State ZIP, Country]`
-- **Governing law:** `[State / Country]`
-  (These four fill the Privacy Policy and Terms on every campaign. While they're in [brackets], the
+- **Mailing address:** `3218 E Bell Rd #1260, Phoenix, AZ 85032, USA`
+- **Governing law:** `Arizona, United States`
+  (These four fill the Privacy Policy and Terms on every campaign. While any are in [brackets], the
   pages show them highlighted and the dashboard warns. Change them here, then run `/legal all`.)
 
 This repo publishes affiliate landing pages to GitHub Pages at the Site URL above.
